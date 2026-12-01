@@ -18,7 +18,7 @@ A JSON database mapping Windows process names (`.exe`) to game/application names
 
 ## Stats
 
-- **Total entries:** 2,787
+- **Total entries:** 2,897
 
 ## Coverage
 

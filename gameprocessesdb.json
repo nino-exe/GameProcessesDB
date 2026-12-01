@@ -11145,5 +11145,445 @@
   {
     "processName": "MortalKombat11.exe",
     "Name": "Mortal Kombat 11"
+  },
+  {
+    "processName": "cod26-cod.exe",
+    "Name": "Call of Duty: Modern Warfare 4"
+  },
+  {
+    "processName": "sp26-cod.exe",
+    "Name": "Call of Duty: Modern Warfare 4"
+  },
+  {
+    "processName": "cod25-cod.exe",
+    "Name": "Call of Duty: Black Ops 7"
+  },
+  {
+    "processName": "sp25-cod.exe",
+    "Name": "Call of Duty: Black Ops 7"
+  },
+  {
+    "processName": "sp24-cod.exe",
+    "Name": "Call of Duty: Black Ops 6"
+  },
+  {
+    "processName": "cod23-cod.exe",
+    "Name": "Call of Duty: Modern Warfare III"
+  },
+  {
+    "processName": "mp23-cod.exe",
+    "Name": "Call of Duty: Modern Warfare III"
+  },
+  {
+    "processName": "sp23-cod.exe",
+    "Name": "Call of Duty: Modern Warfare III"
+  },
+  {
+    "processName": "cod22-cod.exe",
+    "Name": "Call of Duty: Modern Warfare II"
+  },
+  {
+    "processName": "sp22-cod.exe",
+    "Name": "Call of Duty: Modern Warfare II"
+  },
+  {
+    "processName": "boiii.exe",
+    "Name": "Call of Duty: Black Ops III (BOIII)"
+  },
+  {
+    "processName": "blackops.exe",
+    "Name": "Call of Duty: Black Ops"
+  },
+  {
+    "processName": "mw2cr.exe",
+    "Name": "Call of Duty: Modern Warfare 2 Campaign Remastered"
+  },
+  {
+    "processName": "h1_sp64_ship.exe",
+    "Name": "Call of Duty: Modern Warfare Remastered"
+  },
+  {
+    "processName": "h2m-mod.exe",
+    "Name": "Call of Duty: Modern Warfare Remastered (H2M)"
+  },
+  {
+    "processName": "bf6.exe",
+    "Name": "Battlefield 6"
+  },
+  {
+    "processName": "bf6event.exe",
+    "Name": "Battlefield 6"
+  },
+  {
+    "processName": "pioneergame.exe",
+    "Name": "ARC Raiders"
+  },
+  {
+    "processName": "sandfall-win64-shipping.exe",
+    "Name": "Clair Obscur: Expedition 33"
+  },
+  {
+    "processName": "sandfall-wingdk-shipping.exe",
+    "Name": "Clair Obscur: Expedition 33"
+  },
+  {
+    "processName": "borderlands4.exe",
+    "Name": "Borderlands 4"
+  },
+  {
+    "processName": "re9.exe",
+    "Name": "Resident Evil Requiem"
+  },
+  {
+    "processName": "oblivionremastered-win64-shipping.exe",
+    "Name": "The Elder Scrolls IV: Oblivion Remastered"
+  },
+  {
+    "processName": "oblivionremastered-wingdk-shipping.exe",
+    "Name": "The Elder Scrolls IV: Oblivion Remastered"
+  },
+  {
+    "processName": "doomthedarkages.exe",
+    "Name": "DOOM: The Dark Ages"
+  },
+  {
+    "processName": "acshadows.exe",
+    "Name": "Assassin's Creed Shadows"
+  },
+  {
+    "processName": "splitfiction.exe",
+    "Name": "Split Fiction"
+  },
+  {
+    "processName": "metaphor.exe",
+    "Name": "Metaphor: ReFantazio"
+  },
+  {
+    "processName": "once_human.exe",
+    "Name": "Once Human"
+  },
+  {
+    "processName": "client-win64-shipping.exe",
+    "Name": "Wuthering Waves"
+  },
+  {
+    "processName": "wuthering waves.exe",
+    "Name": "Wuthering Waves"
+  },
+  {
+    "processName": "x6game-win64-shipping.exe",
+    "Name": "Infinity Nikki"
+  },
+  {
+    "processName": "schedule i.exe",
+    "Name": "Schedule I"
+  },
+  {
+    "processName": "repo.exe",
+    "Name": "R.E.P.O."
+  },
+  {
+    "processName": "peak.exe",
+    "Name": "PEAK"
+  },
+  {
+    "processName": "mafiatheoldcountry.exe",
+    "Name": "Mafia: The Old Country"
+  },
+  {
+    "processName": "nightreign.exe",
+    "Name": "ELDEN RING NIGHTREIGN"
+  },
+  {
+    "processName": "blue prince.exe",
+    "Name": "Blue Prince"
+  },
+  {
+    "processName": "skate.exe",
+    "Name": "skate."
+  },
+  {
+    "processName": "ninjagaiden4-steam.exe",
+    "Name": "Ninja Gaiden 4"
+  },
+  {
+    "processName": "theouterworlds2-win64-shipping.exe",
+    "Name": "The Outer Worlds 2"
+  },
+  {
+    "processName": "uagame.exe",
+    "Name": "Arena Breakout: Infinite"
+  },
+  {
+    "processName": "where winds meet.exe",
+    "Name": "Where Winds Meet"
+  },
+  {
+    "processName": "wwm.exe",
+    "Name": "Where Winds Meet"
+  },
+  {
+    "processName": "megabonk.exe",
+    "Name": "Megabonk"
+  },
+  {
+    "processName": "hytaleclient.exe",
+    "Name": "Hytale"
+  },
+  {
+    "processName": "codevein2-win64-shipping.exe",
+    "Name": "CODE VEIN II"
+  },
+  {
+    "processName": "pragmata_sketchbook.exe",
+    "Name": "PRAGMATA"
+  },
+  {
+    "processName": "dunesandbox-win64-shipping.exe",
+    "Name": "Dune: Awakening"
+  },
+  {
+    "processName": "dunesandbox.exe",
+    "Name": "Dune: Awakening"
+  },
+  {
+    "processName": "dunesandbox_be.exe",
+    "Name": "Dune: Awakening"
+  },
+  {
+    "processName": "f1_25.exe",
+    "Name": "F1 25"
+  },
+  {
+    "processName": "nba2k26.exe",
+    "Name": "NBA 2K26"
+  },
+  {
+    "processName": "mgsdelta-win64-shipping.exe",
+    "Name": "Metal Gear Solid Delta: Snake Eater"
+  },
+  {
+    "processName": "shf-win64-shipping.exe",
+    "Name": "Silent Hill f"
+  },
+  {
+    "processName": "cronos-win64-shipping.exe",
+    "Name": "Cronos: The New Dawn"
+  },
+  {
+    "processName": "hellisus-win64-shipping.exe",
+    "Name": "Hell Is Us"
+  },
+  {
+    "processName": "atomfall.exe",
+    "Name": "Atomfall"
+  },
+  {
+    "processName": "southofmidnight.exe",
+    "Name": "South of Midnight"
+  },
+  {
+    "processName": "bbq-win64-shipping.exe",
+    "Name": "The First Berserker: Khazan"
+  },
+  {
+    "processName": "blueclient-win64-shipping.exe",
+    "Name": "inZOI"
+  },
+  {
+    "processName": "inzoi-win64-shipping.exe",
+    "Name": "inZOI"
+  },
+  {
+    "processName": "supermarket simulator.exe",
+    "Name": "Supermarket Simulator"
+  },
+  {
+    "processName": "sb-win64-shipping.exe",
+    "Name": "Stellar Blade"
+  },
+  {
+    "processName": "ffxvi.exe",
+    "Name": "FINAL FANTASY XVI"
+  },
+  {
+    "processName": "ff7rebirth_.exe",
+    "Name": "FINAL FANTASY VII REBIRTH"
+  },
+  {
+    "processName": "mewgenics.exe",
+    "Name": "Mewgenics"
+  },
+  {
+    "processName": "highguardclient-win64-shipping.exe",
+    "Name": "Highguard"
+  },
+  {
+    "processName": "arkascended_be.exe",
+    "Name": "ARK: Survival Ascended"
+  },
+  {
+    "processName": "eu5.exe",
+    "Name": "Europa Universalis V"
+  },
+  {
+    "processName": "grounded2-wingdk-shipping.exe",
+    "Name": "Grounded 2"
+  },
+  {
+    "processName": "grounded2-wingrts-shipping.exe",
+    "Name": "Grounded 2"
+  },
+  {
+    "processName": "gowde-steam.exe",
+    "Name": "Gears of War: Reloaded"
+  },
+  {
+    "processName": "hollow knight silksong.exe",
+    "Name": "Hollow Knight: Silksong"
+  },
+  {
+    "processName": "dawnwalker.exe",
+    "Name": "The Blood of Dawnwalker"
+  },
+  {
+    "processName": "onimushawots.exe",
+    "Name": "Onimusha: Way of the Sword"
+  },
+  {
+    "processName": "sevgame-win64-shipping.exe",
+    "Name": "ROMEO IS A DEAD MAN"
+  },
+  {
+    "processName": "dworigins.exe",
+    "Name": "DYNASTY WARRIORS: ORIGINS"
+  },
+  {
+    "processName": "avowed-wingdk-shipping.exe",
+    "Name": "Avowed"
+  },
+  {
+    "processName": "civ7_win64_dx12_finalrelease.exe",
+    "Name": "Sid Meier's Civilization VII"
+  },
+  {
+    "processName": "deltaforceclient-win64-shipping.exe",
+    "Name": "Delta Force"
+  },
+  {
+    "processName": "deltaforceclient.exe",
+    "Name": "Delta Force"
+  },
+  {
+    "processName": "marvel-win64-shipping.exe",
+    "Name": "Marvel Rivals"
+  },
+  {
+    "processName": "marvel.exe",
+    "Name": "Marvel Rivals"
+  },
+  {
+    "processName": "discovery-d.exe",
+    "Name": "THE FINALS"
+  },
+  {
+    "processName": "discovery-e.exe",
+    "Name": "THE FINALS"
+  },
+  {
+    "processName": "discovery.exe",
+    "Name": "THE FINALS"
+  },
+  {
+    "processName": "portalwars2client-win64-shipping.exe",
+    "Name": "SPLITGATE: Arena Reloaded"
+  },
+  {
+    "processName": "runtimeclient-win64-shipping.exe",
+    "Name": "REMATCH"
+  },
+  {
+    "processName": "ride-win64-shipping.exe",
+    "Name": "RV There Yet?"
+  },
+  {
+    "processName": "dispatch-win64-shipping.exe",
+    "Name": "Dispatch"
+  },
+  {
+    "processName": "deltarune.exe",
+    "Name": "Deltarune"
+  },
+  {
+    "processName": "banana.exe",
+    "Name": "Banana"
+  },
+  {
+    "processName": "liar's bar.exe",
+    "Name": "Liar's Bar"
+  },
+  {
+    "processName": "content warning.exe",
+    "Name": "Content Warning"
+  },
+  {
+    "processName": "buckshot roulette.exe",
+    "Name": "BUCKSHOT ROULETTE"
+  },
+  {
+    "processName": "lockdownprotocol-win64-shipping.exe",
+    "Name": "LOCKDOWN Protocol"
+  },
+  {
+    "processName": "magearena.exe",
+    "Name": "Mage Arena"
+  },
+  {
+    "processName": "wobbly life.exe",
+    "Name": "Wobbly Life"
+  },
+  {
+    "processName": "escapefromtarkovarena.exe",
+    "Name": "Escape from Tarkov: Arena"
+  },
+  {
+    "processName": "endfield.exe",
+    "Name": "ARKNIGHTS: ENDFIELD"
+  },
+  {
+    "processName": "em-win64-shipping.exe",
+    "Name": "Duet Night Abyss"
+  },
+  {
+    "processName": "sonicracingcrossworldssteam.exe",
+    "Name": "Sonic Racing: CrossWorlds"
+  },
+  {
+    "processName": "littlenightmaresiii.exe",
+    "Name": "Little Nightmares III"
+  },
+  {
+    "processName": "bloodlines2-win64-shipping.exe",
+    "Name": "Vampire: The Masquerade - Bloodlines 2"
+  },
+  {
+    "processName": "jwe3.exe",
+    "Name": "Jurassic World Evolution 3"
+  },
+  {
+    "processName": "lop-win64-shipping.exe",
+    "Name": "Lies of P"
+  },
+  {
+    "processName": "frostpunk2betashipping-win64-shipping.exe",
+    "Name": "Frostpunk 2"
+  },
+  {
+    "processName": "thealters-win64-shipping.exe",
+    "Name": "The Alters"
+  },
+  {
+    "processName": "dyinglightgame_thebeast_x64_rwdi.exe",
+    "Name": "Dying Light: The Beast"
   }
 ]
